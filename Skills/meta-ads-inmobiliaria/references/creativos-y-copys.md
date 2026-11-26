@@ -10,7 +10,7 @@
 - Dejá **zona segura** en 9:16: sin texto importante en el 14 % superior ni el 35 % inferior (lo tapan la interfaz y el copy).
 - Primeros 3 segundos = gancho (precio + zona en ventas; pregunta o dato en captación).
 - Subtítulos siempre (la mayoría mira sin sonido).
-- **Mejoras de contenido Advantage+** (Meta modifica el creativo con IA: música, brillo, expansión de imagen, variaciones de texto): **desactivá** las que alteren cómo se ve la propiedad (expansión/generación de imagen, retoques visuales). Una propiedad tiene que verse como es.
+- **Mejoras de contenido Advantage+** (Meta modifica el creativo con IA: música, brillo, expansión de imagen, variaciones de texto): **desactivalas todas** (regla de la agencia: nada de Advantage). Además, una propiedad tiene que verse como es, y la música y los textos los decidimos nosotros. Revisá también la sección de mejoras dentro de cada formato (video, imagen, carrusel): Meta a veces las activa por separado.
 
 ## Copys — estructura
 Español rioplatense (vos), frases cortas, 1–2 emojis como mucho, tono de `Marca.md`.

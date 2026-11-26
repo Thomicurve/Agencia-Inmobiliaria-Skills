@@ -50,7 +50,7 @@ KPI principal: **costo por calificado** (y al cierre, costo por captación / por
 
 ## Árbol de diagnóstico (de arriba hacia abajo; quedate con el primero que aplique)
 1. **No gasta / gasta muy poco** → público demasiado chico (ampliar radio 1 km o sacar intereses), anuncio rechazado, o tope de gasto de la cuenta.
-2. **CPM muy alto** (> 2× la referencia) → público chico y saturado o mucha competencia: ampliar zona/edad o probar Público Advantage+.
+2. **CPM muy alto** (> 2× la referencia) → público chico y saturado o mucha competencia: ampliar zona/edad o sacar una capa de intereses, siempre a mano (la agencia no usa Advantage+).
 3. **CTR bajo** (< 0,8 %) con CPM normal → el **creativo/gancho** no engancha: cambiar los primeros 3 segundos o el gancho; probar otro formato.
 4. **CTR bien pero pocos resultados** → fricción en el paso siguiente: captación = saludo/preguntas del chat poco claros o número mal; ventas = formulario largo o confuso.
 5. **Muchos resultados pero pocos calificados** → el público o el gancho atrae curiosos: captación = zona mal elegida o gancho demasiado «gratis»; ventas = pasar a «Mayor intención», agregar pregunta de presupuesto, mostrar el precio en el creativo.

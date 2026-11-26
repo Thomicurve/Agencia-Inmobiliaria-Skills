@@ -26,10 +26,34 @@ Para sacar coordenadas: Google Maps → clic derecho en el centro del barrio →
 ## Intereses
 Intereses a probar (notas de la agencia): **inmuebles, ZonaProp, Argenprop, inversión inmobiliaria**, etc. Otros candidatos (sugerencia, a validar): bienes raíces, compra de vivienda, crédito hipotecario, mudanza, arquitectura/decoración del hogar.
 
-Ojo con el **Público Advantage+** (por defecto en Meta): con él activado, edad e intereses son **sugerencias** y Meta puede mostrar el anuncio fuera de ellos (la **ubicación sí se respeta siempre**).
-- Captación con zona chica: la zona ya filtra mucho. Recomendación inicial: **opciones de público originales** con intereses, para probar la regla de la agencia. Si no gasta, probar sin intereses (solo zona + edad).
-- Ventas: probá primero con opciones originales + intereses; si el costo por lead calificado sale alto, una segunda tanda con Advantage+ para comparar.
-- Anotá en `campana.json → conjuntos[].publico_advantage` cuál se usó: es una variable para el análisis.
+### Público de ventas «comprador» (por capas)
+Público investigado por la agencia para **campañas de VENTAS** (no para captación). Se carga en **Segmentación detallada** usando **«Acotar público»** (en Meta: «Y también deben coincidir con»). Cada capa es un **O** por dentro y un **Y** entre capas: la persona tiene que cumplir al menos una opción de **cada** capa.
+
+**Capa 1 · Intereses** (al menos uno):
+Casa (bienes raíces) · Apartamento (bienes raíces) · Buscador de propiedades (bienes raíces) · Vivienda (hogar y jardín) · Inversiones inmobiliarias (inversión) · Bienes raíces (sector) · Inversor (inversión) · Propiedades inmobiliarias (bienes raíces) · Primera vivienda (bienes raíces).
+
+**Y también · Capa 2 · Comportamientos y sector** (al menos uno; en Meta van juntos en la misma capa):
+- Comportamientos: Viajeros frecuentes · Acceso a Facebook (celular): dispositivos Apple (iOS) · Viajeros internacionales frecuentes · Compradores que interactuaron.
+- Sector: Servicios administrativos · Servicios técnicos y de TI · Servicios jurídicos · Gestión · Arquitectura e ingeniería · Servicios de asistencia médica y sanitaria · Funcionarios del gobierno (global) · Cargos e intereses de personas responsables de la toma de decisiones empresariales · Responsables de la toma de decisiones · Responsables de la toma de decisiones de TI · Ingresos de la empresa: de $1 millón a $50 millones · Ingresos de la empresa: menos de $1 millón · Ingresos de la empresa: más de $10 millones.
+
+**Y también · Capa 3 · Padres**: Padres (todos).
+
+La idea: gente con interés inmobiliario **y** señales de poder adquisitivo (viaja, usa iPhone, profesional o decisor) **y** con familia.
+
+Cómo usarlo:
+- Con **opciones de público originales**, como todo en la agencia (con Advantage+ las capas pasarían a ser sugerencias y se perdería el filtro).
+- **Capa 3 (Padres)**: dejala para casas familiares o deptos de 2+ dormitorios. Para monoambientes o producto inversor, sacala (el inversor no tiene por qué ser padre).
+- Es un público **muy acotado**: revisá el tamaño estimado antes de publicar. Si queda por debajo de ~10.000 personas o no gasta en 2–3 días, sacá primero la capa 3, después ampliá localidades.
+- Si Meta no encuentra alguna opción con ese nombre exacto (cambian seguido), buscá la más parecida y anotá el cambio en `aprendizajes.md`.
+- En la ficha y en `campana.json` se identifica como `publico-comprador` (ver `ventas.md`). En `campana.json`, la capa 1 va en `conjuntos[].intereses` y las capas 2 y 3 en `conjuntos[].acotar`, como una lista por capa (`[["Viajeros frecuentes", …], ["Padres (todos)"]]`). En captación, `acotar` queda vacío. Lo ideal es compararlo contra el conjunto con intereses simples: dos conjuntos, mismos anuncios, y ver cuál da **leads calificados** más baratos (no solo leads).
+
+### Sin Advantage: público siempre manual
+Regla de la agencia: **nada de Advantage, todo a mano** para tener control. Meta trae el **Público Advantage+** activado por defecto, y con él edad e intereses pasan a ser solo **sugerencias**: Meta puede mostrar el anuncio fuera de ellos. Por eso:
+- Siempre **«Usar opciones de público originales»** (Meta a veces pide confirmar el cambio: confirmalo).
+- Dentro de la segmentación detallada, si aparece la casilla de **ampliar la segmentación** («Segmentación detallada Advantage» o «Llegar a más personas…»), **desmarcala**. En algunos objetivos Meta la deja fija: en ese caso no se puede evitar, anotalo en `plan.md`.
+- Tampoco usar **públicos similares Advantage** ni ampliación de públicos similares.
+- Si la campaña no gasta, la solución es a mano: ampliar el radio de a 1 km, sacar una capa de intereses o probar solo zona + edad. **No** activar Advantage+.
+- En `campana.json → conjuntos[].publico_advantage` queda siempre `false` (el análisis lo lee).
 
 ## Públicos personalizados (cuando haya datos)
 - **Interactuaron** con la cuenta de IG/página en 90–365 días → buen público de remarketing para ventas.

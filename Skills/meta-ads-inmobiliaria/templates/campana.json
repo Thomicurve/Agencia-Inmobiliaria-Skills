@@ -6,7 +6,7 @@
   "_propiedad": "venta: nombre de la carpeta en Reels con Claude/Propiedades (ej. 'Funes - San Martín 450'); captacion: null",
   "zona": "",
   "estado": "borrador",
-  "_estado_valores": "borrador | aprobada | activa | pausada | cerrada",
+  "_estado_valores": "borrador | aprobada | cargada (borrador en Meta, sin publicar) | activa | pausada | cerrada",
   "fechas": {
     "creada": "",
     "inicio": "",
@@ -38,8 +38,10 @@
       "excluir": [],
       "edad": [30, 65],
       "intereses": ["Inmuebles", "ZonaProp", "Argenprop", "Inversión inmobiliaria"],
+      "acotar": [],
       "publico_advantage": false,
-      "ubicaciones_advantage": true
+      "ubicaciones_advantage": false,
+      "ubicaciones_manuales": ["Facebook Feed", "Facebook Historias", "Facebook Reels", "Instagram Feed", "Instagram Historias", "Instagram Reels", "Instagram Explorar"]
     }
   ],
   "anuncios": [
@@ -49,7 +51,7 @@
       "archivo": "",
       "copy": "anuncios/copys.md#A1",
       "multianunciante_desactivado": true,
-      "mejoras_advantage_visuales_desactivadas": true
+      "mejoras_advantage_desactivadas": true
     }
   ],
   "chat_o_formulario": {

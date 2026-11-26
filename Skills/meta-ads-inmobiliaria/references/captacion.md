@@ -8,14 +8,16 @@
 |---|---|---|
 | Campaña | Objetivo | **Interacción** |
 | Campaña | Categoría especial de anuncios | Ninguna, salvo que Meta la exija (ver `ejecucion.md`) |
-| Campaña | Presupuesto | **Presupuesto de campaña Advantage** activado si hay 2 conjuntos; si hay 1, da igual |
+| Campaña | Configuración | **Manual** (no campaña Advantage+) |
+| Campaña | Presupuesto | **Presupuesto de campaña Advantage DESACTIVADO**: el presupuesto va en cada conjunto |
 | Conjunto | Ubicación de la conversión | **Apps de mensajes** → **WhatsApp** (recomendado) y/o **Instagram** |
 | Conjunto | Objetivo de rendimiento | **Maximizar el número de conversaciones** |
 | Conjunto | Presupuesto diario | **5–10 USD** (incluso **3–7 USD**) |
 | Conjunto | Ubicación geográfica | **Barrios**: pin + radio chico o barrio por nombre. **Nunca la localidad entera ni «todo Rosario»** (ver `segmentacion.md`) |
 | Conjunto | Edad | 30–65+ (propietarios); bajar a 28 solo si la zona es de primeros compradores que ya venden |
+| Conjunto | Público | **Opciones de público originales** (no Público Advantage+; ver `segmentacion.md`) |
 | Conjunto | Intereses | inmuebles, ZonaProp, Argenprop, inversión inmobiliaria, etc. |
-| Conjunto | Ubicaciones (placements) | Advantage+ (automáticas), revisando que los creativos se vean bien en 9:16 y 4:5 |
+| Conjunto | Ubicaciones (placements) | **Manuales** (no Advantage+): ver «Ubicaciones manuales» en `ejecucion.md` |
 | Anuncio | **Anuncios de varios anunciantes** | **DESACTIVADO, siempre** |
 | Anuncio | Plantilla de mensaje | Saludo + 2–3 preguntas frecuentes (abajo) |
 
@@ -49,7 +51,7 @@ CAP | Funes Centro | WSP | 2026-11       (5 USD/día · 14 días)
    ├─ A2 vendimos-carrusel    (casos reales vendidos en la zona, si los hay)
    └─ A3 consejo-reel         (consejo de valor: «3 errores al vender en Funes»)
 ```
-Si se quiere comparar dos zonas: dos conjuntos con presupuesto de campaña Advantage, mismos anuncios.
+Si se quiere comparar dos zonas: dos conjuntos con **el mismo presupuesto diario cada uno** (cargado en el conjunto, sin presupuesto de campaña Advantage) y los mismos anuncios.
 
 ## Ganchos que suelen funcionar para captar
 - Tasación profesional sin cargo / sin compromiso.

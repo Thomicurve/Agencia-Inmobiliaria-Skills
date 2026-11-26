@@ -14,7 +14,7 @@
 - **Zona:** <barrios / pins + radio> — nunca la localidad entera
 - **Edad:** <30–65>
 - **Intereses:** <inmuebles, ZonaProp, Argenprop, inversión inmobiliaria>
-- **Público Advantage+:** <no / sí> (motivo)
+- **Advantage:** todo desactivado (campaña manual, presupuesto por conjunto, público original, ubicaciones manuales, sin mejoras de contenido). Anotar acá si Meta no dejó apagar alguna opción.
 
 ## Anuncios
 | Nombre | Gancho | Formato | Creativo |

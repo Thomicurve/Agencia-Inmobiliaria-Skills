@@ -46,9 +46,13 @@ Meta Ads/
 | Estructura | 1 campaña por zona/tanda, 1–2 conjuntos, 2–3 anuncios | **Una campaña por propiedad** |
 | Presupuesto diario | **5–10 USD**, incluso **3–7 USD** | Según el valor: **3–7 USD** tickets bajos · **5–10 USD** propiedades de 100K–600K USD |
 | Ubicación | **Barrios concretos**, nunca la localidad entera ni «todo Rosario» | Zona de la propiedad + de dónde vienen los compradores |
-| Intereses a probar | inmuebles, ZonaProp, Argenprop, inversión inmobiliaria, etc. | ídem + crédito hipotecario si es apto crédito |
+| Intereses a probar | inmuebles, ZonaProp, Argenprop, inversión inmobiliaria, etc. | ídem + crédito hipotecario si es apto crédito; y el **público comprador por capas** (intereses y comportamientos/sector y padres, ver `segmentacion.md`) |
 
 **Siempre**: desactivar **«Anuncios de varios anunciantes»** (multianunciante) en cada anuncio. Es una casilla a nivel anuncio que Meta deja activada por defecto: si queda activa, el anuncio aparece junto a los de la competencia.
+
+**Nada de Advantage: todo a mano.** La agencia quiere control total, así que se desactiva todo lo «Advantage» que Meta permita desactivar: configuración de campaña manual (no Advantage+), **presupuesto por conjunto** (no «Presupuesto de campaña Advantage»), **opciones de público originales** (no «Público Advantage+»), **ubicaciones manuales** (no «Ubicaciones Advantage+») y **todas** las «Mejoras de contenido Advantage+» apagadas. Si Meta no deja apagar alguna opción (por ejemplo, la ampliación de la segmentación detallada en algunos objetivos), no la fuerces: anotalo en `plan.md` y avisale al usuario.
+
+**La campaña se deja como borrador, nunca activa.** Cuando cargás una campaña (o la cargue el usuario con la ficha), se completa todo y **no se aprieta «Publicar»**: queda guardada como **borrador** en el Administrador de anuncios para que el usuario la revise a mano y la publique él cuando quiera.
 
 Todo lo que agregues que **no** venga de estas reglas (p. ej. presupuesto para propiedades de más de 600K) marcalo en el plan como **«sugerencia, a validar»**.
 
@@ -57,17 +61,18 @@ Todo lo que agregues que **no** venga de estas reglas (p. ej. presupuesto para p
 Identificá en qué fase está el pedido y abrí la guía correspondiente **antes** de actuar:
 
 1. **Planear** → `references/planificacion.md` (+ `captacion.md` o `ventas.md`, + `segmentacion.md`, + `creativos-y-copys.md`). Termina con `campana.json` + `plan.md` + `anuncios/copys.md` aprobados por el usuario (`estado: "aprobada"`).
-2. **Ejecutar** → `references/ejecucion.md`. Genera `ficha-de-carga.md`, repasa el checklist previo a publicar y acompaña la carga. **Publicar o activar la campaña lo hace siempre el usuario** (gasta dinero): vos preparás todo y verificás. Al terminar: `estado: "activa"` y fecha de inicio.
+2. **Ejecutar** → `references/ejecucion.md`. Genera `ficha-de-carga.md`, repasa el checklist y acompaña la carga. La campaña queda **como borrador en Meta** (`estado: "cargada"`). **Revisarla, publicarla y activarla lo hace siempre el usuario** (gasta dinero). Cuando avise que la publicó: `estado: "activa"` y fecha de inicio.
 3. **Analizar** → `references/analisis.md`. El usuario exporta el CSV del Administrador de anuncios a `resultados/`, completa `leads.csv`, y corrés:
    ```bash
    python "{SKILL}/scripts/analizar.py" "<carpeta de la campaña>"
    ```
    El script deja `informes/AAAA-MM-DD.md` con los números y alertas; vos agregás el diagnóstico y **una** recomendación concreta (mantener / cambiar creativo / ajustar público / escalar / pausar). Al cerrar: `--cerrar` suma la fila a `historico.csv` y anotás lo aprendido en `aprendizajes.md`.
 
-Si el usuario pide «cómo van las campañas», listá las carpetas con `estado: "activa"` en `campana.json` y ofrecé analizar cada una.
+Si el usuario pide «cómo van las campañas», listá las carpetas con `estado: "activa"` en `campana.json` y ofrecé analizar cada una. Las que estén en `"cargada"` mencionalas aparte: están como borrador en Meta, esperando que el usuario las revise y publique.
 
 ## Lo que nunca hacés
-- Publicar, activar, subir presupuesto o cargar medios de pago: eso lo hace el usuario.
+- Publicar, activar, subir presupuesto o cargar medios de pago: eso lo hace el usuario. Lo que vos cargás queda siempre como **borrador**.
+- Dejar activada una opción «Advantage» que se pueda desactivar.
 - Pedir o escribir tokens, contraseñas o datos de tarjeta.
 - Prometer en un anuncio algo que la agencia no confirmó (precios, «vendemos en 30 días», «tenemos compradores en tu barrio»).
 - Sacar conclusiones con menos de 7 días o muy pocos resultados: decilo y esperá (ver `analisis.md`).

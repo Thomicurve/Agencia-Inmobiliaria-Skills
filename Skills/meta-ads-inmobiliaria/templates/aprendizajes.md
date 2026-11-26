@@ -15,3 +15,5 @@ Una entrada por campaña cerrada (la más nueva arriba). 2–4 líneas: qué fun
 - Segmentar por barrios, nunca la localidad entera.
 - Desactivar siempre «Anuncios de varios anunciantes».
 - Presupuestos: captación 5–10 USD/día (incluso 3–7); ventas 5–10 USD/día para 100K–600K, 3–7 USD/día para tickets bajos.
+- Nada de Advantage: todo manual (campaña, presupuesto por conjunto, público original, ubicaciones manuales, sin mejoras de contenido).
+- La campaña se carga y queda como borrador; la revisa y publica el usuario a mano.
