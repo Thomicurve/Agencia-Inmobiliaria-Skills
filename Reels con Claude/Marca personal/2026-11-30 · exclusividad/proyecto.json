@@ -9,7 +9,8 @@
  "resolucion": "1080",
  "python": "config.local.json",
  "perfil": "medio",
- "pasada": "5 · FINAL entregado (−14,4 LUFS, pico −1,5 dBTP)",
+ "fuego": "QUEMANDO se prende fuego (FUEGO=1 python build_reel.py behind|final)",
+ "pasada": "5 · FINAL entregado con fuego (−14,4 LUFS, pico −1,5 dBTP)",
  "musica": "lofi (SynthFlow), 12 dB bajo la voz, ducking 7 dB",
  "voz": "trabajo/voz_ia.py versión A: volumen igualado por toma + DeepFilterNet + EQ suave (elegida por el usuario)"
 }

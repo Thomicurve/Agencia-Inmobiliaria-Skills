@@ -33,8 +33,10 @@ IN = "duration: 1.1, ease: VB(0.05)"          # tarjetas: rebote suave
 IN_SOFT = "duration: 1.1, ease: VB(0.035)"
 
 # ───────────── Palabras gigantes DETRÁS de la cabeza (Gilroy ExtraBold blanco 90 %) ─────────────
+import os, random
+FUEGO = os.environ.get("FUEGO") == "1"   # PRUEBA: QUEMANDO se prende fuego (FUEGO=1 python build_reel.py behind)
 BEHIND = [  # id, inicio, fin, texto, tamaño px
-    ("bquem", 4.22, 4.80, "QUEMANDO", 150, 410),           # termina en el corte (lo tapa el destello)
+    ("bquem", 3.80 if FUEGO else 4.22, 4.80, "QUEMANDO", 150, 410),   # con fuego entra en «la estás…» para que se vea arder
     ("bnadie", 14.90, 15.84, "NADIE<br>INVIERTE", 150, 385),  # termina en el corte a «la carrera»
     ("bplata", 26.66, 27.80, "PERDIENDO<br>PLATA", 140, 380),  # termina en el corte a «Por eso»
 ]
@@ -46,6 +48,54 @@ for i, s, e, t, fs, cy in BEHIND:
     BJS += js(f'btl.to("#{i} .in", {{ scale: 1.04, duration: {max(0.1, e - s - 0.5):.2f}, ease: "none" }}, {s + 0.35:.2f});')
     BJS += js(f'btl.to("#{i} .in", {{ opacity: 0, filter: "blur(12px)", duration: 0.15, ease: "power2.in" }}, {e - 0.15:.2f});')
 
+FIRE_CSS = ""
+if FUEGO:
+    # Letras que se prenden en «quemando» (4,28 s): llamas con ruido que sube (SVG turbulence + displacement),
+    # degradado de brasa en las letras, resplandor y chispas que suben. Todo detrás de la cabeza.
+    random.seed(7)
+    T0, T1 = 4.26, 4.80
+    embers = "".join(f'<i id="em{k}" class="em" style="left:{random.uniform(4, 96):.1f}%;bottom:{random.uniform(10, 55):.0f}px;'
+                     f'width:{random.uniform(4, 10):.0f}px;height:{random.uniform(4, 10):.0f}px"></i>' for k in range(34))
+    NT = 30
+    tongues = "".join(f'<i id="fl-t{k}" class="tg" style="left:{3 + k * 94 / NT + random.uniform(-1.2, 1.2):.1f}%;'
+                      f'width:{random.uniform(46, 78):.0f}px;height:{random.uniform(130, 230):.0f}px"></i>' for k in range(NT))
+    fire = ('<div class="fire">'
+            '<svg class="defs" width="0" height="0" aria-hidden="true"><filter id="flame" x="-15%" y="-80%" width="130%" height="220%">'
+            '<feTurbulence id="turb" type="fractalNoise" baseFrequency="0.018 0.030" numOctaves="3" seed="4" result="n"/>'
+            '<feOffset id="noff" in="n" dx="0" dy="0" result="no"/>'
+            '<feDisplacementMap in="SourceGraphic" in2="no" scale="34" xChannelSelector="R" yChannelSelector="G"/></filter></svg>'
+            '<div class="big w">QUEMANDO</div>'
+            f'<div class="flamerow">{tongues}</div>'
+            '<div class="big burn">QUEMANDO</div>'
+            f'<div class="embers">{embers}</div></div>')
+    bh = bh.replace('<div class="big" style="font-size:150px">QUEMANDO</div>', fire)
+    BJS += js(f'btl.set("#bquem .burn, #bquem .flamerow", {{ opacity: 0 }}, 0);')
+    BJS += js(f'btl.to("#bquem .w", {{ opacity: 0, duration: 0.22, ease: "power1.in" }}, {T0 + 0.05:.2f});')
+    BJS += js(f'btl.to("#bquem .burn", {{ opacity: 1, duration: 0.18, ease: "power1.out" }}, {T0:.2f});')
+    BJS += js(f'btl.to("#bquem .flamerow", {{ opacity: 1, duration: 0.2, ease: "power1.out" }}, {T0:.2f});')
+    for k in range(NT):   # cada lengua crece desde abajo y titila a su ritmo
+        BJS += js(f'btl.fromTo("#fl-t{k}", {{ scaleY: 0.2, scaleX: 0.8 }}, {{ scaleY: 1, scaleX: 1, duration: {random.uniform(0.18, 0.3):.2f}, ease: "power2.out" }}, {T0 + random.uniform(0, 0.12):.2f});')
+        BJS += js(f'btl.to("#fl-t{k}", {{ scaleY: {random.uniform(0.65, 1.3):.2f}, x: {random.uniform(-8, 8):.0f}, duration: {random.uniform(0.07, 0.12):.2f}, yoyo: true, repeat: 3, ease: "sine.inOut" }}, {T0 + 0.3:.2f});')
+    BJS += js(f'btl.fromTo("#noff", {{ attr: {{ dy: 0 }} }}, {{ attr: {{ dy: -320 }}, duration: {T1 - 3.80:.2f}, ease: "none" }}, 3.80);')
+    BJS += js(f'btl.fromTo("#bquem .burn", {{ backgroundPosition: "50% 100%" }}, {{ backgroundPosition: "50% 0%", duration: 0.12, yoyo: true, repeat: 4, ease: "sine.inOut" }}, {T0:.2f});')
+    for k in range(34):
+        t = T0 + random.uniform(0.0, 0.32)
+        d = random.uniform(0.35, 0.55)
+        BJS += js(f'btl.fromTo("#em{k}", {{ opacity: 0, y: 0, x: 0 }}, {{ opacity: 1, y: {-random.uniform(80, 240):.0f}, x: {random.uniform(-40, 40):.0f}, duration: {d:.2f}, ease: "power1.out" }}, {t:.2f});')
+        BJS += js(f'btl.to("#em{k}", {{ opacity: 0, duration: 0.15 }}, {min(t + d - 0.1, T1 - 0.16):.2f});')
+    FIRE_CSS = """
+        #behind-root .fire { position: relative; display: grid; place-items: center; font-size: 150px; }
+        #behind-root .fire > .big { grid-area: 1 / 1; }
+        #behind-root .defs { position: absolute; }
+        #behind-root .burn { color: transparent; text-shadow: none; background: linear-gradient(0deg, #fff3c2 0%, #ffd246 28%, #ff8a1e 55%, #ec3d10 80%, #7d1204 100%);
+              background-size: 100% 160%; -webkit-background-clip: text; background-clip: text; filter: drop-shadow(0 0 18px rgba(255,120,20,.85)) drop-shadow(0 0 50px rgba(255,70,0,.55)); }
+        #behind-root .flamerow { position: absolute; left: 4%; right: 4%; bottom: 44%; height: 240px; filter: url(#flame); pointer-events: none; }
+        #behind-root .tg { position: absolute; bottom: 0; display: block; transform-origin: 50% 100%; margin-left: -30px; mix-blend-mode: screen; filter: blur(7px);
+              border-radius: 50% 50% 45% 45% / 70% 70% 30% 30%;
+              background: radial-gradient(ellipse 50% 60% at 50% 78%, rgba(255,246,196,.95) 0%, rgba(255,190,60,.9) 28%, rgba(255,105,20,.75) 55%, rgba(220,40,10,0) 78%); }
+        #behind-root .embers { position: absolute; inset: 0; pointer-events: none; }
+        #behind-root .em { position: absolute; display: block; border-radius: 50%; opacity: 0; background: #ffc35a; box-shadow: 0 0 10px 3px rgba(255,140,30,.9); }"""
+
 behind = f"""<!doctype html>
 <html lang="es"><head><meta charset="UTF-8" /></head>
   <body>
@@ -55,7 +105,7 @@ behind = f"""<!doctype html>
         #behind-root .bh {{ position: absolute; left: 0; right: 0; top: 180px; height: 520px; /* se pisa por elemento */ display: flex; align-items: center; justify-content: center; }}
         #behind-root .in {{ display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; }}
         #behind-root .big {{ font-family: "Gilroy", sans-serif; font-weight: 800; line-height: .86; letter-spacing: -.01em; text-align: center; white-space: nowrap;
-              color: rgba(255,255,255,.9); text-shadow: 0 10px 40px rgba(23,40,68,.55); }}
+              color: rgba(255,255,255,.9); text-shadow: 0 10px 40px rgba(23,40,68,.55); }}{FIRE_CSS}
       </style>
       <div id="behind-root" data-composition-id="behind" data-width="{W_}" data-height="{H_}" data-duration="{DUR}">
 {bh}
