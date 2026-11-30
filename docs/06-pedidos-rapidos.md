@@ -15,6 +15,8 @@
 - *Escribí el guion de un reel de marca personal sobre por qué me dedico a esto.*
 - *Hacé un reel de captación con la toma de la Bandeja, revisión rápida.*
 - *Reel de marca personal con texto detrás de la cabeza.*
+- *En la parte de «cerramos el trato» poné un video de un apretón de manos.*
+- *Buscame 3 videos de entrega de llaves para el banco.*
 
 ## Estilos
 - *Mostrame el estilo de captación en una tabla.*

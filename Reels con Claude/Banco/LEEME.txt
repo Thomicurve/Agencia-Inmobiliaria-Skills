@@ -1,0 +1,2 @@
+Videos y fotos de stock que se reusan en varios reels (apretón de manos, entrega de llaves, firma...).
+Una carpeta por tema, cada una con su creditos.json. Queda solo en esta compu (no se sube a GitHub).

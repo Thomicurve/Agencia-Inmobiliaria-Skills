@@ -25,7 +25,7 @@ Referencias: `referencias/` (dejá ahí reels de marca personal que te gusten). 
 - Logo AB claro solo en el cierre.
 
 ## Recursos
-**Permitidos:** texto detrás de la cabeza · subtítulos detrás de la cabeza (2–4 frases) · palabras gigantes · fotos personales o del equipo de `recursos/` · tarjeta de frase · zooms suaves · destello de luz (máx. 2) · escena a pantalla completa con fondo azul que se mueve (máx. 1 por reel) · logo AB al final.
+**Permitidos:** texto detrás de la cabeza · subtítulos detrás de la cabeza (2–4 frases) · palabras gigantes · fotos personales o del equipo de `recursos/` · tarjeta de frase · zooms suaves · destello de luz (máx. 2) · escena a pantalla completa con fondo azul que se mueve (máx. 1 por reel) · logo AB al final · b-roll de stock solo para ilustrar una idea (máx. 2 por reel, 1,5–3 s; lo que vende sos vos).
 **Prohibidos:** cartel de precio · listas largas de datos · caja de comentario de Instagram (salvo que el CTA sea comentar) · emojis · stickers · zooms de golpe (punch-in) · grabación de pantalla del celular · más de 2 destellos.
 
 ## Sonido

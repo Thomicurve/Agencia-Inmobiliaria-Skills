@@ -22,7 +22,7 @@ Referencias: `referencias/` (dejá ahí reels de captación que te gusten).
 - Logo AB claro chico abajo a la izquierda durante todo el video (opacidad 85 %), fuera de la zona de botones.
 
 ## Recursos
-**Permitidos:** tarjetas de lista/pasos · números con conteo · ✓ / ✗ (lo que sí y lo que no) · íconos de proceso de `recursos/iconos/` (tasación, documentos, llave, cartel vendido, calendario) · captura de un aviso o de un comentario real (difuminando datos personales) · logo AB fijo.
+**Permitidos:** tarjetas de lista/pasos · números con conteo · ✓ / ✗ (lo que sí y lo que no) · íconos de proceso de `recursos/iconos/` (tasación, documentos, llave, cartel vendido, calendario) · captura de un aviso o de un comentario real (difuminando datos personales) · logo AB fijo · b-roll o fotos de stock (`recursos.py`: firma, apretón de manos, entrega de llaves, cartel de vendido) máx. 3 por reel, 1,5–3 s cada uno.
 **Prohibidos:** cartel de precio de propiedad · caja de comentario de Instagram (el CTA es por privado) · texto detrás de la cabeza · emojis · Synthwave.
 
 ## Sonido

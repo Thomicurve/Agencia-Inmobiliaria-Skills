@@ -1,6 +1,6 @@
 ---
 name: editar-reels-claude
-description: Fábrica de reels verticales de la inmobiliaria. Tres tipos, cada uno con su estilo y sus recursos permitidos — PROPIEDADES (recorrido o planos con voz en off, cartel de precio, datos desde propiedad.json), CAPTACIÓN y MARCA PERSONAL (cabeza parlante). Entrevista corta, comprueba el equipo y edita por pasadas con vista previa: limpieza de voz, montaje con velocidad suave, corte de silencios, recorte del sujeto, subtítulos con palabra clave, motion graphics de cristal, efectos y música por síntesis y máster a −14 LUFS. Úsala cuando el usuario pida hacer o editar un reel, short o TikTok (de una propiedad, de captación o de marca personal), dé de alta una propiedad nueva, ordene la Bandeja, o quiera ajustar la marca o un estilo.
+description: Fábrica de reels verticales de la inmobiliaria. Tres tipos, cada uno con su estilo y sus recursos permitidos — PROPIEDADES (recorrido o planos con voz en off, cartel de precio, datos desde propiedad.json), CAPTACIÓN y MARCA PERSONAL (cabeza parlante). Entrevista corta, comprueba el equipo y edita por pasadas con vista previa: limpieza de voz, montaje con velocidad suave, corte de silencios, recorte del sujeto, subtítulos con palabra clave, motion graphics de cristal, b-roll, fotos e íconos de stock (Pexels, Pixabay, Iconify), efectos y música por síntesis y máster a −14 LUFS. Úsala cuando el usuario pida hacer o editar un reel, short o TikTok (de una propiedad, de captación o de marca personal), dé de alta una propiedad nueva, ordene la Bandeja, quiera ajustar la marca o un estilo, o pida videos, fotos o íconos para ilustrar un reel.
 ---
 
 # Fábrica de reels (leer primero)
@@ -9,7 +9,7 @@ description: Fábrica de reels verticales de la inmobiliaria. Tres tipos, cada u
 
 La carpeta de la fábrica es **`{AG}/Reels con Claude`** (`{FAB}`). Su `LEEME.md` tiene el mapa completo.
 
-**Resolver el estilo de cada reel = `{FAB}/Marca/Marca.md` + `{FAB}/Estilos/<Tipo>/estilo.md`** (el de tipo gana solo en lo que dice). Respetá la lista **Permitidos / Prohibidos** de recursos del tipo: nunca uses un recurso prohibido aunque la plantilla lo traiga. Íconos y recursos del tipo: `{FAB}/Estilos/<Tipo>/recursos/`; logos y fuentes: `{FAB}/Marca/`.
+**Resolver el estilo de cada reel = `{FAB}/Marca/Marca.md` + `{FAB}/Estilos/<Tipo>/estilo.md`** (el de tipo gana solo en lo que dice). Respetá la lista **Permitidos / Prohibidos** de recursos del tipo: nunca uses un recurso prohibido aunque la plantilla lo traiga. Íconos y recursos del tipo: `{FAB}/Estilos/<Tipo>/recursos/`; logos y fuentes: `{FAB}/Marca/`. Videos, fotos e íconos de stock (apretón de manos, llaves, familia mudándose…): sección **Recursos de stock** más abajo.
 
 | Tipo | Carpeta del reel | Formatos | Datos |
 |---|---|---|---|
@@ -103,7 +103,7 @@ El script avisa del tiempo que queda; si es mucho, ofrece seguir sin texto detr�
 4. Diseño: caja a la altura del pecho, nunca sobre la cara (en 4K: `top 2520`, alto 520, `left 160`, `right 300`). Palabra clave grande con la fuente de impacto de la guía. **Textos sin rebote**: entradas suaves de 0,3-0,45 s, variadas (por caracteres, por palabras o la línea entera).
 
 ## Pasada 4 · Motion graphics
-1. **Primero el plan**, sin construir: tabla con lo que dice, el tiempo, qué aparece y por qué (ejemplo: `{SKILL}/ejemplo-toma9/plan-graficos.md`). La cantidad sale de la respuesta «Gráficos». **Espera la aprobación** (también en revisión rápida).
+1. **Primero el plan**, sin construir: tabla con lo que dice, el tiempo, qué aparece, **de dónde sale** (gráfico propio · ícono · b-roll o foto de stock) y por qué (ejemplo: `{SKILL}/ejemplo-toma9/plan-graficos.md`). La cantidad sale de la respuesta «Gráficos». **Espera la aprobación** (también en revisión rápida).
 2. Construye con HyperFrames (`npx hyperframes`) en `<proyecto>/graficos/`, **en dos etapas** (ver `{SKILL}/ejemplo-toma9/build_reel.py` y `compositions/`):
    - capa **detrás** (palabras gigantes, logos) → `npx hyperframes render . --format mov -o ../trabajo/behind.mov`
    - `python "{SKILL}/scripts/make_base.py" --plate trabajo/cut.mp4 --matte trabajo/matte.mp4 --behind trabajo/behind.mov --out graficos/assets/base.mp4`
@@ -114,6 +114,26 @@ El script avisa del tiempo que queda; si es mucho, ofrece seguir sin texto detr�
 5. Reglas: un gráfico por idea, disparado en su palabra; **logos y capturas reales** (`Marca/logos/`, recursos en `Estilos/<Tipo>/recursos/`; solo los permitidos para el tipo); las tarjetas empiezan **por debajo de la barbilla también con el zoom máximo** (en 4K, `top ≥ 2130`); oculta el subtítulo cuando un gráfico ya dice lo mismo; la escena a pantalla completa lleva fondo limpio (degradados que se mueven, cuadrícula sutil).
 6. Trampas de HyperFrames: subcomposiciones con todo dentro de `<template>`; **nunca selectores con plantillas** (`` `#${id}` ``), así que genera el JS con selectores literales; no animes `margin` ni `width`; `@font-face` con fuentes locales; `npx hyperframes check` antes de cada render.
 7. **Revisión visual antes del render final**: `npx hyperframes snapshot . --at <tiempos críticos> --no-end` y revisa: cara y barbilla libres, zona segura, textos sin cortar, una idea a la vez. En revisión guiada, envía una vista previa ligera y espera «siguiente».
+
+## Recursos de stock (b-roll, fotos, íconos)
+Cuando el guion habla de algo que se puede **mostrar** (cerrar un trato → apretón de manos; entrega de llaves; familia mudándose; firma de escritura), se puede bajar un recurso de stock. Fuentes de uso comercial libre y sin obligación de citar: **Pexels y Pixabay** (videos y fotos; necesitan una clave gratis en `config.local.json` → `pexels_key`, `pixabay_key`) e **Iconify** (íconos, solo colecciones MIT/ISC/Apache; sin clave).
+1. **Solo si el estilo del tipo lo permite** (`Permitidos` del `estilo.md`). En **Propiedades nunca** se usan casas, ambientes ni barrios de stock: confunden al comprador.
+2. Proponelos en el plan de gráficos (columna «de dónde sale») y esperá el OK como con el resto.
+3. Buscá **en inglés**, con palabras concretas («business handshake», «giving house keys», «signing contract»):
+   ```bash
+   python "{SKILL}/scripts/recursos.py" buscar --tipo video --q "business handshake" --dest "<proyecto>/recursos/apreton"
+   ```
+   Tipos: `video` · `foto` · `ilustracion` (solo Pixabay) · `icono`. Deja `hoja.jpg` con miniaturas numeradas recortadas a vertical: **miralas** (y mostráselas en revisión guiada) y elegí descartando las que tengan texto, logos de otras marcas, caras en primer plano que distraigan o look de banco de imágenes muy armado.
+4. Bajá la elegida ya lista para el reel (vertical 9:16, 30 fps, sin audio, recortada):
+   ```bash
+   python "{SKILL}/scripts/recursos.py" bajar --dest "<proyecto>/recursos/apreton" --n 2 --vertical 1080 --dur 3 [--inicio 1.5]
+   python "{SKILL}/scripts/recursos.py" bajar --dest "<carpeta>" --n 1,4 --color "#FFFFFF"   # íconos SVG ya coloreados
+   ```
+   `--vertical 2160` si el reel es 4K. Cada descarga queda anotada en `creditos.json` (fuente, autor, licencia).
+5. Si falta la clave, explicá cómo sacarla (`docs/08-recursos-de-stock.md`, 2 minutos, gratis) y pedile que te la pegue: la guardás vos en `config.local.json`. Mientras tanto, los íconos andan igual.
+6. **Cómo se usan en cabeza parlante**: b-roll a pantalla completa de 1,5-3 s mientras sigue la voz (corte en la palabra, entra y sale con un fundido corto de 0,2 s o un whoosh) o dentro de una tarjeta de cristal por debajo de la barbilla. Nunca en los 2 primeros segundos (el gancho es tu cara) ni sobre el CTA. Los subtítulos siguen encima. En HyperFrames, `<video src="assets/…" muted playsinline>` copiando el clip a `graficos/assets/`.
+7. **Íconos**: usá siempre la misma familia en un reel (la del `estilo.md` o `Marca.md`; si no dice, Phosphor `ph:`, que tiene variantes `-light`, `-bold`, `-fill`, `-duotone`). Los que sirvan para otros reels copialos a `Estilos/<Tipo>/recursos/iconos/`.
+8. Clips que se van a reusar (el apretón de manos sirve para muchos reels): copialos a `{FAB}/Banco/<tema>/` con su `creditos.json`, y **mirá ahí primero** antes de buscar de nuevo.
 
 ## Pasada 5 · Sonido
 ```bash

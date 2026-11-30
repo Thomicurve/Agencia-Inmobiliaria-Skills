@@ -30,6 +30,7 @@ Cada `estilo.md` tiene: objetivo · tono y estructura · subtítulos · gráfico
 - Cada tipo tiene `Estilos/<Tipo>/recursos/iconos/`. Lo que está ahí **solo se usa en ese tipo**.
 - Formato: SVG de un color (blanco o #172844), trazo de 2 px, sin fondo.
 - Pedí: *«Diseñá íconos de dormitorio, baño, m², pileta y ubicación para propiedades, con el estilo de la marca.»*
+- O bajalos hechos: *«Buscá íconos de llave, contrato y casa y guardalos en captación.»* (ver [08 · Recursos de stock](08-recursos-de-stock.md)).
 - La lista **Permitidos / Prohibidos** al final de cada `estilo.md` es la que manda: Claude no usa un recurso prohibido aunque lo pidas de pasada (te va a avisar).
 
 ## Formatos (cómo se arma un video)

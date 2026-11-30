@@ -31,7 +31,7 @@ Se suma a `Marca/Marca.md`. Aprobado con los reels de la primera propiedad (nov 
 
 ## Recursos
 **Permitidos:** cartel de precio · etiquetas de zona · tarjetas de datos con conteo · ✓ · íconos de ambientes de `recursos/iconos/` (dormitorio, baño, m², pileta, ubicación) · caja de comentario de Instagram · logo AB claro chico al final.
-**Prohibidos:** texto detrás de la cabeza · palabras gigantes a mitad del video · emojis · stickers · escenas a pantalla completa con fondo de color (tapan la casa) · música Synthwave.
+**Prohibidos:** videos o fotos de stock de casas, ambientes o barrios (confunden con la propiedad real; íconos de stock sí) · texto detrás de la cabeza · palabras gigantes a mitad del video · emojis · stickers · escenas a pantalla completa con fondo de color (tapan la casa) · música Synthwave.
 
 ## Sonido
 - Música: Lo-Fi suave. Efectos: whoosh en cada cambio de escena, uiclick en cada ✓, riser + impact + braaam en la palabra del CTA.

@@ -21,6 +21,7 @@ Reels con Claude/
 │   ├─ propiedad-planos/       LEEME.md + plantilla/ (scripts)
 │   ├─ propiedad-recorrido/    LEEME.md + plantilla/
 │   └─ cabeza-parlante/        LEEME.md (usa la skill)
+├─ Banco/                      ← videos y fotos de stock que se reusan (apretón de manos, llaves…). SOLO LOCAL.
 ├─ Propiedades/                ← una carpeta por propiedad (SOLO LOCAL: no se sube a GitHub)
 │   └─ <Localidad> - <Dirección>/
 │       ├─ propiedad.json      precio, dirección, datos, palabra del CTA (se cambia solo acá)
@@ -28,7 +29,7 @@ Reels con Claude/
 │       ├─ tomas/<recorrida | planos | planos-hablado>/
 │       └─ reels/AAAA-MM-DD · <formato>/   proyecto.json · trabajo/ · graficos/ · FINAL · portada
 ├─ Captacion/                  ← un reel por carpeta
-│   └─ AAAA-MM-DD · <tema>/    toma/ · guion.md · proyecto.json · trabajo/ · graficos/ · FINAL
+│   └─ AAAA-MM-DD · <tema>/    toma/ · guion.md · proyecto.json · recursos/ (stock) · trabajo/ · graficos/ · FINAL
 └─ Marca personal/             ← igual que Captacion
 ```
 

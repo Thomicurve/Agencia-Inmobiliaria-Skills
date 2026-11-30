@@ -30,6 +30,13 @@ Reels con Claude/Bandeja/*
 Reels con Claude/Captacion/*/toma/
 Reels con Claude/Marca personal/*/toma/
 
+# Recursos de stock bajados (Pexels, Pixabay): quedan en cada compu
+Reels con Claude/Banco/*
+!Reels con Claude/Banco/LEEME.txt
+**/recursos/*/hoja.jpg
+**/recursos/*/*.jpg
+**/recursos/*/busqueda.json
+
 # Carpetas de trabajo de cada reel: solo se suben los scripts y los .json
 **/trabajo/*
 !**/trabajo/*.py

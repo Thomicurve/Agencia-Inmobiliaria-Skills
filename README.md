@@ -24,6 +24,7 @@ Para **renderizar videos** en esa compu: `.\instalar.ps1 -Completo` (ver [docs/0
 | [05 · Meta Ads](docs/05-meta-ads.md) | campañas con los reels |
 | [06 · Pedidos rápidos](docs/06-pedidos-rapidos.md) | frases para copiar y pegar en Claude |
 | [07 · Demo para la oficina](docs/07-demo-oficina.md) | guión de 15 minutos para mostrar el sistema |
+| [08 · Recursos de stock](docs/08-recursos-de-stock.md) | videos, fotos e íconos de stock para los reels (apretón de manos, llaves…) |
 
 ## Mapa
 ```
