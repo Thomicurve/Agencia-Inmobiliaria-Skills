@@ -1,0 +1,15 @@
+{
+ "categoria": "marca personal",
+ "formato": "cabeza-parlante",
+ "tema": "exclusiva vs varias inmobiliarias",
+ "guion": "guion.md",
+ "tomas": ["toma/IMG_6536.mov", "toma/IMG_6537.mov", "toma/IMG_6538.mov", "toma/IMG_6539.mov"],
+ "nota_tomas": "Los 4 clips se unieron en trabajo/vertical.mp4 (en ese orden). Candidatas por parte en tomas-candidatas/ (★ elegida, ☆ segunda). Las elegidas están en trabajo/keep.json.",
+ "estilo": ["Marca/Marca.md", "Estilos/Marca personal/estilo.md"],
+ "resolucion": "1080",
+ "python": "config.local.json",
+ "perfil": "medio",
+ "pasada": "5 · FINAL entregado (−14,4 LUFS, pico −1,5 dBTP)",
+ "musica": "lofi (SynthFlow), 12 dB bajo la voz, ducking 7 dB",
+ "voz": "trabajo/voz_ia.py versión A: volumen igualado por toma + DeepFilterNet + EQ suave (elegida por el usuario)"
+}

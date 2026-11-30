@@ -21,6 +21,7 @@ ap.add_argument("--sfx", default="")
 ap.add_argument("--music", default="")
 ap.add_argument("--music-under", type=float, default=12)
 ap.add_argument("--duck", type=float, default=7)
+ap.add_argument("--voice", default="", help="voz ya procesada y cortada (en la línea de tiempo del reel): se usa tal cual en vez de limpiar audio48k.wav")
 ap.add_argument("--video", default="", help="vídeo final sin audio masterizado: si se indica, se crea --out con el máster")
 ap.add_argument("--out", default="")
 ap.add_argument("--lufs", type=float, default=-14)
@@ -54,8 +55,11 @@ for i, (s, e) in enumerate(KEEP):
     labels += f"[a{i}]"
 parts.append(f"{labels}concat=n={len(KEEP)}:v=0:a=1,highpass=f=80,afftdn=nf=-30:nr=8,"
              "acompressor=threshold=-20dB:ratio=2.5:attack=8:release=140:makeup=2,aformat=channel_layouts=stereo[v]")
-run(["ffmpeg", "-v", "error", "-y", "-i", P("audio48k.wav"), "-filter_complex", ";".join(parts), "-map", "[v]", "-ar", str(SR), "-c:a", "pcm_f32le", P("voz.wav")])
-voz = load(P("voz.wav"))
+if a.voice:
+    voz = load(a.voice)
+else:
+    run(["ffmpeg", "-v", "error", "-y", "-i", P("audio48k.wav"), "-filter_complex", ";".join(parts), "-map", "[v]", "-ar", str(SR), "-c:a", "pcm_f32le", P("voz.wav")])
+    voz = load(P("voz.wav"))
 n = int(DUR * SR) + SR
 mix = np.zeros((n, 2), np.float32); mix[:min(n, len(voz))] = voz[:n]
 

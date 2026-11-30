@@ -1,0 +1,1180 @@
+[
+ {
+  "text": "Si le diste",
+  "key": false,
+  "phrase": 0,
+  "start": 0.0,
+  "end": 0.513,
+  "words": [
+   {
+    "w": "Si",
+    "t": 0.0
+   },
+   {
+    "w": "le",
+    "t": 0.213
+   },
+   {
+    "w": "diste",
+    "t": 0.333
+   }
+  ]
+ },
+ {
+  "text": "tu casa a",
+  "key": false,
+  "phrase": 0,
+  "start": 0.513,
+  "end": 1.193,
+  "words": [
+   {
+    "w": "tu",
+    "t": 0.513
+   },
+   {
+    "w": "casa",
+    "t": 0.653
+   },
+   {
+    "w": "a",
+    "t": 0.933
+   }
+  ]
+ },
+ {
+  "text": "5 inmobiliarias,",
+  "key": true,
+  "phrase": 0,
+  "start": 1.193,
+  "end": 2.267,
+  "words": [
+   {
+    "w": "5",
+    "t": 1.193
+   },
+   {
+    "w": "inmobiliarias,",
+    "t": 1.473
+   }
+  ]
+ },
+ {
+  "text": "no la estás",
+  "key": false,
+  "phrase": 1,
+  "start": 2.267,
+  "end": 2.727,
+  "words": [
+   {
+    "w": "no",
+    "t": 2.267
+   },
+   {
+    "w": "la",
+    "t": 2.467
+   },
+   {
+    "w": "estás",
+    "t": 2.567
+   }
+  ]
+ },
+ {
+  "text": "vendiendo",
+  "key": false,
+  "phrase": 1,
+  "start": 2.727,
+  "end": 3.127,
+  "words": [
+   {
+    "w": "vendiendo",
+    "t": 2.727
+   }
+  ]
+ },
+ {
+  "text": "más rápido,",
+  "key": true,
+  "phrase": 1,
+  "start": 3.127,
+  "end": 3.88,
+  "words": [
+   {
+    "w": "más",
+    "t": 3.127
+   },
+   {
+    "w": "rápido,",
+    "t": 3.267
+   }
+  ]
+ },
+ {
+  "text": "la estás",
+  "key": false,
+  "phrase": 2,
+  "start": 3.88,
+  "end": 4.28,
+  "words": [
+   {
+    "w": "la",
+    "t": 3.88
+   },
+   {
+    "w": "estás",
+    "t": 4.0
+   }
+  ]
+ },
+ {
+  "text": "quemando.",
+  "key": true,
+  "phrase": 2,
+  "start": 4.28,
+  "end": 4.833,
+  "words": [
+   {
+    "w": "quemando.",
+    "t": 4.28
+   }
+  ]
+ },
+ {
+  "text": "Pensalo",
+  "key": false,
+  "phrase": 3,
+  "start": 4.833,
+  "end": 5.233,
+  "words": [
+   {
+    "w": "Pensalo",
+    "t": 4.833
+   }
+  ]
+ },
+ {
+  "text": "como",
+  "key": false,
+  "phrase": 3,
+  "start": 5.233,
+  "end": 5.633,
+  "words": [
+   {
+    "w": "como",
+    "t": 5.2330000000000005
+   }
+  ]
+ },
+ {
+  "text": "comprador.",
+  "key": true,
+  "phrase": 3,
+  "start": 5.633,
+  "end": 6.033,
+  "words": [
+   {
+    "w": "comprador.",
+    "t": 5.633000000000001
+   }
+  ]
+ },
+ {
+  "text": "Ves la casa",
+  "key": false,
+  "phrase": 4,
+  "start": 6.033,
+  "end": 6.447,
+  "words": [
+   {
+    "w": "Ves",
+    "t": 6.033000000000001
+   },
+   {
+    "w": "la",
+    "t": 6.147
+   },
+   {
+    "w": "casa",
+    "t": 6.247
+   }
+  ]
+ },
+ {
+  "text": "publicada en",
+  "key": false,
+  "phrase": 4,
+  "start": 6.447,
+  "end": 6.987,
+  "words": [
+   {
+    "w": "publicada",
+    "t": 6.447
+   },
+   {
+    "w": "en",
+    "t": 6.887
+   }
+  ]
+ },
+ {
+  "text": "distintos portales,",
+  "key": true,
+  "phrase": 4,
+  "start": 6.987,
+  "end": 8.007,
+  "words": [
+   {
+    "w": "distintos",
+    "t": 6.987
+   },
+   {
+    "w": "portales,",
+    "t": 7.307
+   }
+  ]
+ },
+ {
+  "text": "con distintas",
+  "key": false,
+  "phrase": 5,
+  "start": 8.007,
+  "end": 8.527,
+  "words": [
+   {
+    "w": "con",
+    "t": 8.007
+   },
+   {
+    "w": "distintas",
+    "t": 8.107
+   }
+  ]
+ },
+ {
+  "text": "fotos y",
+  "key": false,
+  "phrase": 5,
+  "start": 8.527,
+  "end": 8.987,
+  "words": [
+   {
+    "w": "fotos",
+    "t": 8.527
+   },
+   {
+    "w": "y",
+    "t": 8.787
+   }
+  ]
+ },
+ {
+  "text": "hasta a veces",
+  "key": false,
+  "phrase": 5,
+  "start": 8.987,
+  "end": 9.467,
+  "words": [
+   {
+    "w": "hasta",
+    "t": 8.987
+   },
+   {
+    "w": "a",
+    "t": 9.167
+   },
+   {
+    "w": "veces",
+    "t": 9.347
+   }
+  ]
+ },
+ {
+  "text": "con",
+  "key": false,
+  "phrase": 5,
+  "start": 9.467,
+  "end": 9.867,
+  "words": [
+   {
+    "w": "con",
+    "t": 9.467
+   }
+  ]
+ },
+ {
+  "text": "distintos precios.",
+  "key": true,
+  "phrase": 5,
+  "start": 9.867,
+  "end": 10.733,
+  "words": [
+   {
+    "w": "distintos",
+    "t": 9.867
+   },
+   {
+    "w": "precios.",
+    "t": 10.067
+   }
+  ]
+ },
+ {
+  "text": "¿Y qué",
+  "key": false,
+  "phrase": 6,
+  "start": 10.733,
+  "end": 11.133,
+  "words": [
+   {
+    "w": "¿Y",
+    "t": 10.733
+   },
+   {
+    "w": "qué",
+    "t": 10.94
+   }
+  ]
+ },
+ {
+  "text": "pensás?",
+  "key": true,
+  "phrase": 6,
+  "start": 11.133,
+  "end": 11.533,
+  "words": [
+   {
+    "w": "pensás?",
+    "t": 11.133000000000001
+   }
+  ]
+ },
+ {
+  "text": "Que por algo",
+  "key": false,
+  "phrase": 7,
+  "start": 11.533,
+  "end": 12.027,
+  "words": [
+   {
+    "w": "Que",
+    "t": 11.533000000000001
+   },
+   {
+    "w": "por",
+    "t": 11.707
+   },
+   {
+    "w": "algo",
+    "t": 11.867
+   }
+  ]
+ },
+ {
+  "text": "esa casa",
+  "key": false,
+  "phrase": 7,
+  "start": 12.027,
+  "end": 12.427,
+  "words": [
+   {
+    "w": "esa",
+    "t": 12.027
+   },
+   {
+    "w": "casa",
+    "t": 12.187
+   }
+  ]
+ },
+ {
+  "text": "no se está vendiendo.",
+  "key": true,
+  "phrase": 7,
+  "start": 12.427,
+  "end": 13.14,
+  "words": [
+   {
+    "w": "no",
+    "t": 12.427
+   },
+   {
+    "w": "se",
+    "t": 12.547
+   },
+   {
+    "w": "está",
+    "t": 12.647
+   },
+   {
+    "w": "vendiendo.",
+    "t": 12.787
+   }
+  ]
+ },
+ {
+  "text": "Y cuando",
+  "key": false,
+  "phrase": 8,
+  "start": 13.14,
+  "end": 13.56,
+  "words": [
+   {
+    "w": "Y",
+    "t": 13.14
+   },
+   {
+    "w": "cuando",
+    "t": 13.32
+   }
+  ]
+ },
+ {
+  "text": "nadie es",
+  "key": false,
+  "phrase": 8,
+  "start": 13.56,
+  "end": 13.96,
+  "words": [
+   {
+    "w": "nadie",
+    "t": 13.56
+   },
+   {
+    "w": "es",
+    "t": 13.78
+   }
+  ]
+ },
+ {
+  "text": "dueño",
+  "key": true,
+  "phrase": 8,
+  "start": 13.96,
+  "end": 14.36,
+  "words": [
+   {
+    "w": "dueño",
+    "t": 13.96
+   }
+  ]
+ },
+ {
+  "text": "del resultado,",
+  "key": false,
+  "phrase": 8,
+  "start": 14.36,
+  "end": 14.96,
+  "words": [
+   {
+    "w": "del",
+    "t": 14.360000000000001
+   },
+   {
+    "w": "resultado,",
+    "t": 14.360000000000001
+   }
+  ]
+ },
+ {
+  "text": "nadie invierte.",
+  "key": true,
+  "phrase": 9,
+  "start": 14.96,
+  "end": 15.867,
+  "words": [
+   {
+    "w": "nadie",
+    "t": 14.96
+   },
+   {
+    "w": "invierte.",
+    "t": 15.16
+   }
+  ]
+ },
+ {
+  "text": "Y se convierte",
+  "key": false,
+  "phrase": 10,
+  "start": 15.867,
+  "end": 16.487,
+  "words": [
+   {
+    "w": "Y",
+    "t": 15.867
+   },
+   {
+    "w": "se",
+    "t": 16.027
+   },
+   {
+    "w": "convierte",
+    "t": 16.127
+   }
+  ]
+ },
+ {
+  "text": "en una",
+  "key": false,
+  "phrase": 10,
+  "start": 16.487,
+  "end": 16.887,
+  "words": [
+   {
+    "w": "en",
+    "t": 16.487
+   },
+   {
+    "w": "una",
+    "t": 16.567
+   }
+  ]
+ },
+ {
+  "text": "carrera",
+  "key": true,
+  "phrase": 10,
+  "start": 16.887,
+  "end": 17.287,
+  "words": [
+   {
+    "w": "carrera",
+    "t": 16.886999999999997
+   }
+  ]
+ },
+ {
+  "text": "por ver",
+  "key": false,
+  "phrase": 11,
+  "start": 17.287,
+  "end": 17.967,
+  "words": [
+   {
+    "w": "por",
+    "t": 17.286999999999995
+   },
+   {
+    "w": "ver",
+    "t": 17.587
+   }
+  ]
+ },
+ {
+  "text": "quién llega",
+  "key": false,
+  "phrase": 11,
+  "start": 17.967,
+  "end": 18.46,
+  "words": [
+   {
+    "w": "quién",
+    "t": 17.967
+   },
+   {
+    "w": "llega",
+    "t": 18.18
+   }
+  ]
+ },
+ {
+  "text": "primero",
+  "key": true,
+  "phrase": 11,
+  "start": 18.46,
+  "end": 18.86,
+  "words": [
+   {
+    "w": "primero",
+    "t": 18.46
+   }
+  ]
+ },
+ {
+  "text": "con un",
+  "key": false,
+  "phrase": 11,
+  "start": 18.86,
+  "end": 19.26,
+  "words": [
+   {
+    "w": "con",
+    "t": 18.86
+   },
+   {
+    "w": "un",
+    "t": 18.9
+   }
+  ]
+ },
+ {
+  "text": "comprador",
+  "key": false,
+  "phrase": 11,
+  "start": 19.26,
+  "end": 19.66,
+  "words": [
+   {
+    "w": "comprador",
+    "t": 19.259999999999998
+   }
+  ]
+ },
+ {
+  "text": "y no por",
+  "key": false,
+  "phrase": 12,
+  "start": 19.66,
+  "end": 20.32,
+  "words": [
+   {
+    "w": "y",
+    "t": 19.659999999999997
+   },
+   {
+    "w": "no",
+    "t": 19.94
+   },
+   {
+    "w": "por",
+    "t": 20.08
+   }
+  ]
+ },
+ {
+  "text": "venderla bien.",
+  "key": true,
+  "phrase": 12,
+  "start": 20.32,
+  "end": 21.167,
+  "words": [
+   {
+    "w": "venderla",
+    "t": 20.32
+   },
+   {
+    "w": "bien.",
+    "t": 20.78
+   }
+  ]
+ },
+ {
+  "text": "Encima",
+  "key": false,
+  "phrase": 13,
+  "start": 21.167,
+  "end": 21.593,
+  "words": [
+   {
+    "w": "Encima",
+    "t": 21.167
+   }
+  ]
+ },
+ {
+  "text": "el comprador",
+  "key": false,
+  "phrase": 13,
+  "start": 21.593,
+  "end": 22.113,
+  "words": [
+   {
+    "w": "el",
+    "t": 21.593
+   },
+   {
+    "w": "comprador",
+    "t": 21.693
+   }
+  ]
+ },
+ {
+  "text": "va de",
+  "key": false,
+  "phrase": 13,
+  "start": 22.113,
+  "end": 22.513,
+  "words": [
+   {
+    "w": "va",
+    "t": 22.113
+   },
+   {
+    "w": "de",
+    "t": 22.353
+   }
+  ]
+ },
+ {
+  "text": "inmobiliaria en inmobiliaria",
+  "key": true,
+  "phrase": 13,
+  "start": 22.513,
+  "end": 23.993,
+  "words": [
+   {
+    "w": "inmobiliaria",
+    "t": 22.512999999999998
+   },
+   {
+    "w": "en",
+    "t": 23.073
+   },
+   {
+    "w": "inmobiliaria",
+    "t": 23.333
+   }
+  ]
+ },
+ {
+  "text": "buscando",
+  "key": false,
+  "phrase": 14,
+  "start": 23.993,
+  "end": 24.613,
+  "words": [
+   {
+    "w": "buscando",
+    "t": 23.993
+   }
+  ]
+ },
+ {
+  "text": "la que le",
+  "key": false,
+  "phrase": 14,
+  "start": 24.613,
+  "end": 25.093,
+  "words": [
+   {
+    "w": "la",
+    "t": 24.613
+   },
+   {
+    "w": "que",
+    "t": 24.853
+   },
+   {
+    "w": "le",
+    "t": 24.973
+   }
+  ]
+ },
+ {
+  "text": "haga",
+  "key": false,
+  "phrase": 14,
+  "start": 25.093,
+  "end": 25.493,
+  "words": [
+   {
+    "w": "haga",
+    "t": 25.093
+   }
+  ]
+ },
+ {
+  "text": "precio",
+  "key": true,
+  "phrase": 14,
+  "start": 25.493,
+  "end": 25.893,
+  "words": [
+   {
+    "w": "precio",
+    "t": 25.493
+   }
+  ]
+ },
+ {
+  "text": "y el que",
+  "key": false,
+  "phrase": 15,
+  "start": 25.893,
+  "end": 26.32,
+  "words": [
+   {
+    "w": "y",
+    "t": 25.892999999999997
+   },
+   {
+    "w": "el",
+    "t": 26.18
+   },
+   {
+    "w": "que",
+    "t": 26.26
+   }
+  ]
+ },
+ {
+  "text": "termina",
+  "key": false,
+  "phrase": 15,
+  "start": 26.32,
+  "end": 26.72,
+  "words": [
+   {
+    "w": "termina",
+    "t": 26.32
+   }
+  ]
+ },
+ {
+  "text": "perdiendo plata",
+  "key": true,
+  "phrase": 15,
+  "start": 26.72,
+  "end": 27.2,
+  "words": [
+   {
+    "w": "perdiendo",
+    "t": 26.72
+   },
+   {
+    "w": "plata",
+    "t": 26.94
+   }
+  ]
+ },
+ {
+  "text": "sos vos.",
+  "key": false,
+  "phrase": 15,
+  "start": 27.2,
+  "end": 27.833,
+  "words": [
+   {
+    "w": "sos",
+    "t": 27.2
+   },
+   {
+    "w": "vos.",
+    "t": 27.5
+   }
+  ]
+ },
+ {
+  "text": "Por eso, en",
+  "key": false,
+  "phrase": 16,
+  "start": 27.833,
+  "end": 28.787,
+  "words": [
+   {
+    "w": "Por",
+    "t": 27.833
+   },
+   {
+    "w": "eso,",
+    "t": 28.047
+   },
+   {
+    "w": "en",
+    "t": 28.687
+   }
+  ]
+ },
+ {
+  "text": "Aguilera Bienes Raíces,",
+  "key": true,
+  "phrase": 16,
+  "start": 28.787,
+  "end": 29.947,
+  "words": [
+   {
+    "w": "Aguilera",
+    "t": 28.787
+   },
+   {
+    "w": "Bienes",
+    "t": 29.107
+   },
+   {
+    "w": "Raíces,",
+    "t": 29.227
+   }
+  ]
+ },
+ {
+  "text": "en la",
+  "key": false,
+  "phrase": 17,
+  "start": 29.947,
+  "end": 30.347,
+  "words": [
+   {
+    "w": "en",
+    "t": 29.947
+   },
+   {
+    "w": "la",
+    "t": 30.047
+   }
+  ]
+ },
+ {
+  "text": "mayoría",
+  "key": false,
+  "phrase": 17,
+  "start": 30.347,
+  "end": 30.747,
+  "words": [
+   {
+    "w": "mayoría",
+    "t": 30.346999999999998
+   }
+  ]
+ },
+ {
+  "text": "de casos",
+  "key": false,
+  "phrase": 17,
+  "start": 30.747,
+  "end": 31.147,
+  "words": [
+   {
+    "w": "de",
+    "t": 30.746999999999996
+   },
+   {
+    "w": "casos",
+    "t": 30.746999999999996
+   }
+  ]
+ },
+ {
+  "text": "trabajamos con",
+  "key": false,
+  "phrase": 17,
+  "start": 31.147,
+  "end": 31.547,
+  "words": [
+   {
+    "w": "trabajamos",
+    "t": 31.146999999999995
+   },
+   {
+    "w": "con",
+    "t": 31.167
+   }
+  ]
+ },
+ {
+  "text": "exclusiva.",
+  "key": true,
+  "phrase": 17,
+  "start": 31.547,
+  "end": 31.967,
+  "words": [
+   {
+    "w": "exclusiva.",
+    "t": 31.546999999999993
+   }
+  ]
+ },
+ {
+  "text": "Porque así",
+  "key": false,
+  "phrase": 18,
+  "start": 31.967,
+  "end": 32.493,
+  "words": [
+   {
+    "w": "Porque",
+    "t": 31.967
+   },
+   {
+    "w": "así",
+    "t": 32.233
+   }
+  ]
+ },
+ {
+  "text": "podemos",
+  "key": false,
+  "phrase": 18,
+  "start": 32.493,
+  "end": 32.893,
+  "words": [
+   {
+    "w": "podemos",
+    "t": 32.493
+   }
+  ]
+ },
+ {
+  "text": "invertir",
+  "key": false,
+  "phrase": 18,
+  "start": 32.893,
+  "end": 33.333,
+  "words": [
+   {
+    "w": "invertir",
+    "t": 32.893
+   }
+  ]
+ },
+ {
+  "text": "tiempo y dinero",
+  "key": true,
+  "phrase": 18,
+  "start": 33.333,
+  "end": 34.453,
+  "words": [
+   {
+    "w": "tiempo",
+    "t": 33.333
+   },
+   {
+    "w": "y",
+    "t": 33.833
+   },
+   {
+    "w": "dinero",
+    "t": 34.153
+   }
+  ]
+ },
+ {
+  "text": "de verdad",
+  "key": false,
+  "phrase": 18,
+  "start": 34.453,
+  "end": 34.973,
+  "words": [
+   {
+    "w": "de",
+    "t": 34.453
+   },
+   {
+    "w": "verdad",
+    "t": 34.653
+   }
+  ]
+ },
+ {
+  "text": "en tu propiedad.",
+  "key": false,
+  "phrase": 18,
+  "start": 34.973,
+  "end": 35.947,
+  "words": [
+   {
+    "w": "en",
+    "t": 34.973
+   },
+   {
+    "w": "tu",
+    "t": 35.373
+   },
+   {
+    "w": "propiedad.",
+    "t": 35.493
+   }
+  ]
+ },
+ {
+  "text": "Si estás",
+  "key": false,
+  "phrase": 19,
+  "start": 35.947,
+  "end": 36.347,
+  "words": [
+   {
+    "w": "Si",
+    "t": 35.947
+   },
+   {
+    "w": "estás",
+    "t": 36.147
+   }
+  ]
+ },
+ {
+  "text": "pensando en",
+  "key": false,
+  "phrase": 19,
+  "start": 36.347,
+  "end": 36.827,
+  "words": [
+   {
+    "w": "pensando",
+    "t": 36.347
+   },
+   {
+    "w": "en",
+    "t": 36.707
+   }
+  ]
+ },
+ {
+  "text": "vender,",
+  "key": true,
+  "phrase": 19,
+  "start": 36.827,
+  "end": 37.327,
+  "words": [
+   {
+    "w": "vender,",
+    "t": 36.827
+   }
+  ]
+ },
+ {
+  "text": "escribime",
+  "key": true,
+  "phrase": 20,
+  "start": 37.327,
+  "end": 37.847,
+  "words": [
+   {
+    "w": "escribime",
+    "t": 37.327
+   }
+  ]
+ },
+ {
+  "text": "y te cuento",
+  "key": false,
+  "phrase": 20,
+  "start": 37.847,
+  "end": 38.467,
+  "words": [
+   {
+    "w": "y",
+    "t": 37.847
+   },
+   {
+    "w": "te",
+    "t": 38.107
+   },
+   {
+    "w": "cuento",
+    "t": 38.227
+   }
+  ]
+ },
+ {
+  "text": "cómo lo hacemos",
+  "key": false,
+  "phrase": 20,
+  "start": 38.467,
+  "end": 39.233,
+  "words": [
+   {
+    "w": "cómo",
+    "t": 38.467
+   },
+   {
+    "w": "lo",
+    "t": 38.707
+   },
+   {
+    "w": "hacemos",
+    "t": 38.827
+   }
+  ]
+ }
+]

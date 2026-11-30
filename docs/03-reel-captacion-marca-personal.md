@@ -29,10 +29,11 @@ Copiá la toma a `Bandeja/` y decí:
 Claude crea `Captacion/AAAA-MM-DD · <tema>/` (o en `Marca personal/`), te hace una entrevista corta (calidad, revisión guiada o rápida, música) y edita en pasadas:
 1. Transcribe y **te muestra la transcripción**: decís qué palabras están mal y qué sacar.
 2. Corta silencios y tomas falsas → vista previa.
+   - **Si grabaste de corrido repitiendo cada frase varias veces**, pedí: *«Buscá la mejor toma de cada parte del guion y separame las candidatas»*. Claude arma `tomas-candidatas/` (un clip con audio por intento, ★ la elegida, ☆ la segunda) y un primer corte; después le decís *«en el Gancho usá la D»*.
 3. (Marca personal) recorta tu figura para poner texto detrás.
 4. Subtítulos: **te muestra las palabras clave** → aprobás.
 5. **Plan de gráficos** (qué aparece y cuándo) → aprobás → render.
-6. Sonido y máster → `FINAL - ….mp4` + `portada.png`.
+6. Sonido y máster → `FINAL - ….mp4` + `portada.png`. Si la voz suena apagada o con ruido (micrófono de mano, celular), Claude la limpia con IA (DeepFilterNet; la primera vez pide permiso para instalarlo). Si suena rara, pedile versiones para comparar.
 
 ## 4 · Ajustar el estilo
 Al terminar decí qué cambiarías (*«la palabra clave más chica»*, *«sin logo fijo»*) y pedí:

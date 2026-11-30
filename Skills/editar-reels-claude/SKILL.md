@@ -139,8 +139,10 @@ Cuando el guion habla de algo que se puede **mostrar** (cerrar un trato → apre
 ```bash
 cd "{SKILL}/scripts" && node synthflow_render.cjs sfx "<proyecto>/trabajo/sfx"
 cd "{SKILL}/scripts" && node synthflow_render.cjs music synthwave <duración+2> "<proyecto>/trabajo/musica.wav"   # o lofi
-python "{SKILL}/scripts/mix.py" --work trabajo --sfx trabajo/sfx.json --music trabajo/musica.wav --video trabajo/reel-video.mp4 --out "FINAL - <tema>.mp4"
+python "{SKILL}/scripts/limpiar_voz.py" --work trabajo        # voz limpia con IA → trabajo/voz-limpia.wav
+python "{SKILL}/scripts/mix.py" --work trabajo --voice trabajo/voz-limpia.wav --sfx trabajo/sfx.json --music trabajo/musica.wav --video trabajo/reel-video.mp4 --out "FINAL - <tema>.mp4"
 ```
+- **Voz**: si la toma es del celular o de un micrófono de mano (voz apagada, con ruido o tomas a distinto volumen), usá `limpiar_voz.py`: iguala el volumen de cada toma, limpia con DeepFilterNet y ecualiza **suave**. **Nunca subas 15-20 dB de agudos con ecualizador** a un audio AAC del celular: suena saturado y con «micro ruido». Si falta DeepFilterNet, pedí permiso para `pip install deepfilternet torchaudio`. Sin `--voice`, `mix.py` hace una limpieza básica.
 - `trabajo/sfx.json`: un efecto por evento visual (golpe en el gancho, whoosh en los cambios de escena, clic en los checks, riser antes de un momento grande), 20-40 ms antes del visual. Ejemplo: `{SKILL}/ejemplo-toma9/sfx-ejemplo.json`.
 - **Efectos entre 20 y 25 dB por debajo de la voz. Música 12 dB por debajo, con ducking de 7 dB.** Máster a −14 LUFS y pico real por debajo de −1 dB, verificado sobre el MP4 final. Con «la mía», usa el archivo de `Marca/musica/`; con «sin música», no pases `--music`.
 - Entrega `FINAL - <tema>.mp4` y `portada.png` (un fotograma con una palabra grande) en la carpeta del proyecto y di dónde están.
