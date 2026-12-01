@@ -1,0 +1,6 @@
+Búsquedas de dueños directos (skill captar-duenos-directos).
+Todo lo de esta carpeta queda SOLO en esta compu: tiene teléfonos de propietarios.
+- ajustes.json   tu firma para los mensajes y el link de video de ejemplo
+- historial.csv  avisos ya cargados al CRM (para no repetirlos)
+- <fecha hora nombre>/  una carpeta por búsqueda (resumen.md para revisar)
+Lo que vale está en el CRM Captaciones de Notion.

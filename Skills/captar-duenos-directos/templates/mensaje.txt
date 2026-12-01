@@ -1,0 +1,8 @@
+{saludo}, ¿cómo estás? Soy {firma}, de {inmobiliaria}. Vi que estás vendiendo {tu_propiedad}. {gancho}
+
+Por eso te escribo: nosotros no dejamos las propiedades solo en los portales. Hacemos videos para redes y campañas de publicidad dirigidas a gente que está buscando comprar en {zona_publico}. Toda la publicidad la paga la inmobiliaria, vos no ponés nada.
+
+Te dejo un ejemplo de cómo quedan los videos:
+{link_ejemplo}
+
+¿Te gustaría que coordinemos un día para conocer {conocer} y contarte cómo {lo_la} mostraríamos?

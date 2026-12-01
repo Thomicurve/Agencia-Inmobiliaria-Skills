@@ -4,6 +4,7 @@ Todo lo que la agencia usa con Claude, en un solo lugar y portable a cualquier c
 
 - **Fábrica de reels** (`Reels con Claude/` + skill `editar-reels-claude`): reels de **propiedades**, **captación** y **marca personal**, cada uno con su estilo.
 - **Meta Ads** (`Meta Ads/` + skill `meta-ads-inmobiliaria`): planear, cargar y analizar campañas de captación y de ventas.
+- **Dueños directos** (skill `captar-duenos-directos`): busca avisos de venta de dueño directo en Zonaprop, MercadoLibre y Argenprop (Rosario y alrededores) y los carga en el CRM de Notion con el mensaje listo.
 
 ## Empezar en una compu nueva (5 minutos)
 ```powershell
@@ -25,6 +26,8 @@ Para **renderizar videos** en esa compu: `.\instalar.ps1 -Completo` (ver [docs/0
 | [06 · Pedidos rápidos](docs/06-pedidos-rapidos.md) | frases para copiar y pegar en Claude |
 | [07 · Demo para la oficina](docs/07-demo-oficina.md) | guión de 15 minutos para mostrar el sistema |
 | [08 · Recursos de stock](docs/08-recursos-de-stock.md) | videos, fotos e íconos de stock para los reels (apretón de manos, llaves…) |
+| [09 · Portadas en Canva](docs/09-portada-canva.md) | plantillas (reel, fotos y vertical) para que el equipo haga portadas sin Claude |
+| [10 · Dueños directos](docs/10-duenos-directos.md) | buscar propietarios que venden solos y cargarlos al CRM de Notion |
 
 ## Mapa
 ```
@@ -33,7 +36,8 @@ Agencia-Inmobiliaria/                 ← este repo
 ├─ docs/                              guías
 ├─ Skills/
 │   ├─ editar-reels-claude/           skill de reels (scripts, plantillas HyperFrames, música SynthFlow)
-│   └─ meta-ads-inmobiliaria/         skill de Meta Ads
+│   ├─ meta-ads-inmobiliaria/         skill de Meta Ads
+│   └─ captar-duenos-directos/        skill de búsqueda de dueños directos en portales
 ├─ Reels con Claude/                  la fábrica
 │   ├─ Bandeja/                       lo recién grabado
 │   ├─ Marca/                         base común: Marca.md, logos, tipografías, música
@@ -42,7 +46,8 @@ Agencia-Inmobiliaria/                 ← este repo
 │   ├─ Propiedades/<Localidad> - <Dirección>/   ⛔ solo local: ficha, guiones, tomas y videos terminados
 │   ├─ Captacion/AAAA-MM-DD · <tema>/
 │   └─ Marca personal/AAAA-MM-DD · <tema>/
-└─ Meta Ads/                          campañas (los leads no se suben)
+├─ Meta Ads/                          campañas (los leads no se suben)
+└─ Dueños directos/                   ⛔ solo local: búsquedas en portales (tienen teléfonos)
 ```
 
 **Repo privado**: tiene datos de la agencia y fuentes con licencia (Gilroy). No lo hagas público.

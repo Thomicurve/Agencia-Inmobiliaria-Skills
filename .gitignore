@@ -57,6 +57,10 @@ Skills/editar-reels-claude/models/
 Meta Ads/**/leads.csv
 Meta Ads/**/resultados/
 
+# Dueños directos: búsquedas en portales con teléfonos de propietarios (solo local)
+Dueños directos/*
+!Dueños directos/LEEME.txt
+
 # Varios
 __pycache__/
 *.pyc

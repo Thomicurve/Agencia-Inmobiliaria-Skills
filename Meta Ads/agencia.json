@@ -1,0 +1,27 @@
+{
+  "nombre": "Aguilera Bienes Raíces",
+  "corredor": "Santiago Aguilera",
+  "matricula": "C.O.C.I.R 2597",
+  "pagina_facebook": "",
+  "instagram": "https://www.instagram.com/aguilerabienesraices_/",
+  "whatsapp": "",
+  "cuenta_publicitaria_id": "",
+  "moneda": "USD",
+  "url_politica_privacidad": "",
+  "responsable_leads": "Thomas (titular de la cuenta)",
+  "horario_respuesta": "Primera hora hábil",
+  "ruta_fabrica_reels": "../Reels con Claude",
+  "requisitos_ok": {
+    "cuenta_publicitaria_y_pago": false,
+    "pagina_e_instagram_conectados": false,
+    "whatsapp_business_conectado": false,
+    "politica_privacidad_publicada": false
+  },
+  "pendientes": [
+    "Página de Facebook",
+    "WhatsApp de la agencia",
+    "ID de la cuenta publicitaria",
+    "URL de la política de privacidad (Meta la exige para publicar un formulario)"
+  ],
+  "notas": "Datos fijos de la agencia. Los tokens, contraseñas y datos de tarjeta NO van acá."
+}

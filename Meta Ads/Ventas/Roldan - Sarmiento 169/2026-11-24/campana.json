@@ -1,0 +1,95 @@
+{
+  "id": "2026-11-24 · Roldan - Sarmiento 169",
+  "tipo": "venta",
+  "propiedad": "Roldan - Sarmiento 169",
+  "zona": "Roldán + Funes + Rosario",
+  "estado": "borrador",
+  "fechas": {
+    "creada": "2026-11-24",
+    "inicio": "",
+    "inicio_tentativo": "2026-11-25",
+    "fin_prevista": "2026-12-15",
+    "fin_real": "",
+    "revisiones": ["2026-11-27", "2026-12-01", "2026-12-08", "2026-12-15"],
+    "_nota_fechas": "Tentativas: se recalculan desde el día real de publicación."
+  },
+  "meta": {
+    "nombre_campana": "VTA | Roldán - Sarmiento 169 | FORM | 2026-11",
+    "objetivo": "Clientes potenciales",
+    "ubicacion_conversion": "Formularios instantáneos",
+    "objetivo_rendimiento": "Maximizar el número de clientes potenciales",
+    "categoria_especial": "ninguna",
+    "presupuesto_campana_advantage": false,
+    "ids": {}
+  },
+  "presupuesto": {
+    "diario_usd": 7,
+    "dias": 21,
+    "total_usd": 147,
+    "nota": "La tarjeta suma IVA y percepciones vigentes sobre lo gastado."
+  },
+  "conjuntos": [
+    {
+      "nombre": "Roldán+Funes+Rosario | 30-60 | intereses-inmo+credito",
+      "ubicaciones": [
+        { "tipo": "localidad", "nombre": "Roldán, Santa Fe" },
+        { "tipo": "localidad", "nombre": "Funes, Santa Fe" },
+        { "tipo": "localidad", "nombre": "Rosario, Santa Fe" }
+      ],
+      "excluir": [],
+      "edad": [30, 60],
+      "intereses": ["Inmuebles", "ZonaProp", "Argenprop", "Inversión inmobiliaria", "Crédito hipotecario"],
+      "publico_advantage": false,
+      "ubicaciones_advantage": true
+    }
+  ],
+  "anuncios": [
+    {
+      "nombre": "A1 recorrido-reel",
+      "angulo": "Recorrido con voz en off",
+      "formato": "video 9:16 · 69 s",
+      "archivo": "Reels con Claude/Propiedades/Roldan - Sarmiento 169/reels/2026-11-20 · recorrido/FINAL- Sarmiento 169 Roldan recorrido.mp4",
+      "copy": "anuncios/copys.md#A1",
+      "multianunciante_desactivado": true,
+      "mejoras_advantage_visuales_desactivadas": true
+    },
+    {
+      "nombre": "A2 hablado-reel",
+      "angulo": "Planos hablando a cámara + paneos con voz en off",
+      "formato": "video 9:16 · 73 s",
+      "archivo": "Reels con Claude/Propiedades/Roldan - Sarmiento 169/reels/2026-11-21 · planos hablado/FINAL - Sarmiento 169 Roldan planos hablado.mp4",
+      "copy": "anuncios/copys.md#A2",
+      "multianunciante_desactivado": true,
+      "mejoras_advantage_visuales_desactivadas": true
+    },
+    {
+      "nombre": "A3 planos-reel",
+      "angulo": "Planos con voz en off",
+      "formato": "video 9:16 · 61 s",
+      "archivo": "Reels con Claude/Propiedades/Roldan - Sarmiento 169/reels/2026-11-21 · planos voz en off/FINAL - Sarmiento 169 Roldan planos voz en off.mp4",
+      "copy": "anuncios/copys.md#A3",
+      "multianunciante_desactivado": true,
+      "mejoras_advantage_visuales_desactivadas": true
+    }
+  ],
+  "chat_o_formulario": {
+    "tipo_formulario": "Mayor intención",
+    "preguntas": [
+      "¿Te interesó esta casa? Elegí ROLDÁN y te paso toda la info → ROLDÁN · Busco algo parecido",
+      "¿Cuándo pensás comprar? → Ya · En 1 a 3 meses · En 3 a 6 meses · Solo estoy mirando",
+      "¿Cómo pensás pagar? → Contado · Crédito hipotecario · Permuta por depto en Rosario · Necesito vender otra propiedad"
+    ],
+    "detalle": "anuncios/copys.md"
+  },
+  "kpis_objetivo": {
+    "fuente": "referencia inicial (analisis.md) — todavía no hay histórico propio",
+    "costo_por_resultado_usd": 3,
+    "ctr_enlace_min_pct": 1.0,
+    "cpm_max_usd": 4,
+    "frecuencia_max": 3,
+    "tasa_calificacion_min_pct": 15,
+    "costo_por_calificado_usd": 20,
+    "calificados_meta": 6
+  },
+  "notas": "Prueba de 3 ángulos de creativo con el mismo público y el mismo formulario. Calificado = compra en 3 meses o menos + forma de pago viable (contado, crédito o permuta por depto en Rosario). Comentarios con la palabra ROLDÁN en los anuncios también se anotan en leads.csv con canal 'comentario'."
+}

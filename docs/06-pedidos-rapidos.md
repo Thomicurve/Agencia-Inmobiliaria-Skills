@@ -9,6 +9,7 @@
 - *Hacé otra versión del reel de <propiedad> con el gancho de la permuta adelante.*
 - *Escribí el texto de la publicación de Instagram de <propiedad>.*
 - *Hacé la portada del reel con la foto de la pileta.*
+- *Armá la portada para Canva (reel, fotos o vertical) de <propiedad> con esta foto.* (ver [09](09-portada-canva.md))
 
 ## Captación y marca personal
 - *Dame 10 ideas de reels de captación para Roldán y Funes.*
@@ -24,6 +25,11 @@
 - *Guardá esta nota en el estilo de propiedades.*
 - *Diseñá íconos para el estilo de captación (tasación, documentos, llave, vendido).*
 - *Convertí este reel en un formato nuevo llamado «antes y después».*
+
+## Dueños directos (captación desde portales)
+- *Buscame todos los dueños directos que venden en Rosario, Funes y Roldán y cargalos al CRM.*
+- *Buscame casas de dueño en Funes hasta 200 mil dólares, de 3 dormitorios o más.*
+- *Traé terrenos de dueño directo en toda la zona publicados en el último mes, solo los que tienen teléfono.*
 
 ## Mantenimiento
 - *Chequeá que el equipo esté listo para hacer reels.*
